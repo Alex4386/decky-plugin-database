@@ -1,5 +1,6 @@
 <!--
     READ ALL COMMENTS IN THIS TEMPLATE BEFORE SUBMITTING YOUR PR!
+    NOT FOLLOWING THIS TEMPLATE MAY RESULT IN YOUR PR BEING DENIED FOR SUSPECTED AI USAGE!
 
     This template is for updating an existing plugin on the store WITHOUT changing the repository it is linked to. If you are taking any other action, please start over by creating a new pull request and selecting the appropriate template.
 
@@ -13,7 +14,7 @@
     - Deleted the unnecessary testing checkbox.
 -->
 
-# REPLACE_WITH_PLUGIN_NAME
+# Update REPLACE_WITH_PLUGIN_NAME to REPLACE_WITH_VERSION_NUMBER
 
 <!--
     Include a detailed summary of what updates you are adding to the plugin, attaching images or videos if necessary. If this is an urgent update (ex. security patch), please explain the urgency and notify the Loader Team on Discord.
@@ -32,6 +33,7 @@ REPLACE_WITH_SUMMARY
 
 - [ ] I am the original author or an authorized maintainer of this plugin.
 - [ ] I have abided by the licenses of the libraries I am utilizing, including attaching license notices where appropriate.
+- [ ] Generative AI was NOT used to write a majority of the code I am submitting.
 
 ### Plugin
 
